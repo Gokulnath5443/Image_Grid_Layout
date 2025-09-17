@@ -1,0 +1,137 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+body{
+    padding-top: 80px;
+    background-image: url(./watercolor-world-art-day-background_23-2149327049.jpg);
+    background-size: cover;
+    padding-bottom: 80px;
+}
+
+
+.parent {
+    background-color: rgb(255, 255, 255);
+    width: 60%;
+    height: 600px;
+    margin: auto;
+    border: 0px solid rgb(126, 126, 126);
+    box-shadow: 2px 3px 9px rgb(80, 79, 79);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3,1fr);
+    grid-template-areas: 
+    'div1 div2 div3'
+    ' div1 div5 div3'
+    'div4 div5 div6'
+    ;
+    gap: 8px;
+    padding: 8px;
+    
+    
+}
+
+    
+.div1{
+ 
+ grid-area:div1;
+ background-image: url(./grid1.jpg);
+ background-size: cover;
+ animation-name: example;
+ animation-duration: 5s;
+ animation-iteration-count: infinite;
+}
+@keyframes example{
+25% {
+    background-image: url('./grid5.jpg');
+  }
+  50% {
+    background-image: url('./grid3.jpg');
+  }
+ 
+}
+
+.div2{
+  background-image: url(./grid2.png);
+  background-size: cover;
+  grid-area: div2;
+   animation-name: exampl;
+ animation-duration: 5s;
+ animation-iteration-count: infinite;
+}
+@keyframes exampl{
+25% {
+    background-image: url('./grid4.jpg');
+  }
+  50% {
+    background-image: url('./grid6.png');
+  }
+ 
+}
+
+.div3{
+   background-image: url(./grid3.jpg);
+  background-size: cover;
+  grid-area:div3;
+  animation-duration: 5s;
+  animation-name: img;
+  animation-iteration-count: infinite;
+
+}
+@keyframes img{
+25% {
+    background-image: url('./grid1.jpg');
+  }
+  50% {
+    background-image: url('./grid5.jpg');
+  }
+}
+
+.div4{
+   background-image: url(./grid4.jpg);
+  background-size: cover;
+  grid-area:div4;
+   animation-name: examp;
+ animation-duration: 5s;
+ animation-iteration-count: infinite;
+}
+@keyframes examp{
+25% {
+    background-image: url('./grid2.png');
+  }
+  50% {
+    background-image: url('./grid6.png');
+  }
+}
+.div5{
+   background-image: url(./grid5.jpg);
+  background-size: cover;
+  grid-area:div5;
+   animation-duration: 5s;
+  animation-name: im;
+  animation-iteration-count: infinite;
+}
+@keyframes im{
+25% {
+    background-image: url('./grid1.jpg');
+  }
+  50% {
+    background-image: url('./grid3.jpg');
+  }
+}
+.div6{
+   background-image: url(./grid6.png);
+  background-size: cover;
+  grid-area:div6;
+   animation-name: exam;
+ animation-duration: 5s;
+ animation-iteration-count: infinite;
+}
+@keyframes exam{
+25% {
+    background-image: url('./grid2.png');
+  }
+  50% {
+  background-image: url('./grid4.jpg');
+  }
+}  
